@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>(❁´◡`❁) Lucas</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Fira+Code&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Allura&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Fira Code', monospace;
+}
+
+body{
+    background:#0a0a0a;
+    color:white;
+    min-height:100vh;
+    padding-top:40px;
+}
+
+/* LOGO */
+.logo-top{
+    font-family:'Allura', cursive;
+    font-size:70px;
+    text-align:center;
+    margin-bottom:30px;
+    letter-spacing:3px;
+    text-shadow: 0 0 10px rgba(255,255,255,0.2);
+}
+
+/* TABS */
+.tabs{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.tab-btn{
+    background:#111;
+    color:white;
+    border:1px solid #333;
+    padding:8px 16px;
+    cursor:pointer;
+    margin:0 5px;
+    border-radius:6px;
+    transition:0.3s;
+}
+
+.tab-btn:hover{
+    background:#1a1a1a;
+}
+
+.tab-btn.active{
+    border-color:#b30000;
+}
+
+/* CONTAINER */
+.wrapper{
+    display:flex;
+    justify-content:center;
+}
+
+.container{
+    width:90%;
+    max-width:800px;
+    padding:50px;
+    border:1px solid #2a2a2a;
+    border-radius:12px;
+    background:#0d0d0d;
+    transition:0.3s;
+}
+
+.container:hover{
+    border-color:#444;
+}
+
+h1{
+    font-size:36px;
+    margin-bottom:8px;
+}
+
+.highlight{
+    background:#b30000;
+    padding:4px 8px;
+}
+
+.small-highlight{
+    background:#b30000;
+    padding:2px 6px;
+}
+
+p{
+    margin:10px 0;
+    line-height:1.7;
+}
+
+.section{
+    margin-top:25px;
+}
+
+.divider{
+    height:1px;
+    background:#222;
+    margin:25px 0;
+}
+
+.flags{
+    margin:10px 0;
+    font-size:20px;
+}
+
+.contact{
+    text-align:center;
+    margin-top:30px;
+    color:#aaa;
+}
+
+/* SNOW */
+#snow {
+    position: fixed;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* COPYRIGHT COM GLOW VERMELHO PISCANTE */
+@keyframes glow {
+    0%, 100% { text-shadow: 0 0 5px #ff0000, 0 0 10px #b30000, 0 0 15px #ff4d4d; opacity: 0.8; }
+    50% { text-shadow: 0 0 10px #ff0000, 0 0 20px #b30000, 0 0 25px #ff9999; opacity: 1; }
+}
+
+.copyright {
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    font-size: 12px;
+    color: #ff0000;
+    font-family: 'Fira Code', monospace;
+    pointer-events: none;
+    animation: glow 2s infinite alternate;
+}
+</style>
+</head>
+<body>
+
+<h1 class="logo-top">azazel</h1>
+
+<div class="tabs">
+    <button onclick="showTab('main', this)" class="tab-btn active">Main</button>
+    <button onclick="showTab('life', this)" class="tab-btn">About my life</button>
+</div>
+
+<div class="wrapper">
+<div class="container">
+
+<!-- MAIN TAB -->
+<div id="main" class="tab-content">
+
+    <h1>Hello, i'm <span class="highlight">Azazel/Lucas</span></h1>
+    
+    <p><em>Quimbandist/Satanism</em></p>
+
+    <p class="small-highlight">
+        Brazilian, main language is Portuguese [pt-br], speaks English [en]
+    </p>
+
+    <div class="flags">🇧🇷 🇺🇸</div>
+
+    <div class="section">
+        <p><strong>Things that I know:</strong></p>
+        <p>HTML, CSS, Basic LuaU, Basic JavaScript.</p>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="section">
+        <p>Interested in playing, reading, and programming.</p>
+        <p>Currently focusing on JavaScript and LuaU.</p>
+
+        <p class="small-highlight">Future languages I want to learn:</p>
+        <p>> Assembly, C#, C++, ReactJS, Python.</p>
+
+        <p class="small-highlight">About me</p>
+        <p>I like cats 🐱 and I like boys :3</p>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="contact">
+        Contact:<br><br>
+        Discord: Azazel <br>
+        GitHub: lucasdevgg or Azazel
+    </div>
+
+</div>
+
+<!-- LIFE TAB -->
+<div id="life" class="tab-content" style="display:none;">
+    <h2>About my life</h2>
+    <div class="divider"></div>
+
+    <p>
+        Hello, my name is Lucas. I’m someone who feels everything very deeply and genuinely.
+        I have different interests and I enjoy exploring whatever sparks my curiosity.
+        I like studying topics related to spirituality and mystery, always trying to understand more about the world.
+        I’m also discovering my feelings and who I truly am.
+    </p>
+
+    <p>
+        I really enjoy reading, talking, and playing games with my friends.
+        I love making new friendships and meeting different people.
+        Sometimes I feel very happy and full of energy.
+        Other times, I deal with difficult moments, like anxiety and sadness.
+        Even so, I keep building my own story, step by step.
+    </p>
+
+    <div class="divider"></div>
+
+    <p>
+        I like boys too, and that’s part of who I am.
+        Because of that, I experience bullying.
+        Sometimes people say things that hurt a lot.
+        I try to be strong, but it’s not always easy.
+    </p>
+
+    <p>
+        There are times when I suffer a lot and wonder if one day things will change.
+        Some days I feel alone even when I’m around other people.
+        I have anxiety and I worry about what others might say about me.
+        Even so, I keep trying to be myself.
+        Because deep down, I just want to be respected and accepted for who I am.
+    </p>
+
+</div>
+
+</div>
+</div>
+
+<!-- MUSIC -->
+<audio id="bgmusic" loop>
+    <source src="musicafundo.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+window.addEventListener("click", () => {
+    const music = document.getElementById("bgmusic");
+    music.play();
+}, { once: true });
+
+function showTab(tabId, element){
+    document.getElementById("main").style.display = "none";
+    document.getElementById("life").style.display = "none";
+    document.getElementById(tabId).style.display = "block";
+
+    const buttons = document.querySelectorAll(".tab-btn");
+    buttons.forEach(btn => btn.classList.remove("active"));
+    element.classList.add("active");
+}
+</script>
+
+<!-- SNOW -->
+<canvas id="snow"></canvas>
+
+<script>
+const canvas = document.getElementById("snow");
+const ctx = canvas.getContext("2d");
+
+canvas.width = window.innerWidth;
+canvas.height = window.innerHeight;
+
+let snowflakes = [];
+
+for (let i = 0; i < 150; i++) {
+    snowflakes.push({
+        x: Math.random() * canvas.width,
+        y: Math.random() * canvas.height,
+        radius: Math.random() * 3 + 1,
+        speed: Math.random() * 1 + 0.5
+    });
+}
+
+function drawSnow() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    ctx.fillStyle = "white";
+    ctx.beginPath();
+    for (let flake of snowflakes) {
+        ctx.moveTo(flake.x, flake.y);
+        ctx.arc(flake.x, flake.y, flake.radius, 0, Math.PI * 2);
+    }
+    ctx.fill();
+    moveSnow();
+}
+
+function moveSnow() {
+    for (let flake of snowflakes) {
+        flake.y += flake.speed;
+        if (flake.y > canvas.height) {
+            flake.y = 0;
+            flake.x = Math.random() * canvas.width;
+        }
+    }
+}
+
+setInterval(drawSnow, 30);
+
+window.addEventListener("resize", () => {
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+});
+</script>
+
+<!-- COPYRIGHT NO CANTO -->
+<div class="copyright">
+    © 2026 Lucas. All rights reserved.
+</div>
+
+</body>
+</html>
